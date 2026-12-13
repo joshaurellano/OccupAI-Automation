@@ -1,162 +1,271 @@
-# OccupAI Automated Tests
+# OccupAI Automated Testing
 
-This project tests the **OccupAI admin website** automatically using [Playwright](https://playwright.dev).
-It opens a browser, clicks through the website like a real person, checks that things work, and
-**takes a screenshot for every test case**.
+Welcome! This project runs automated browser tests for the OccupAI website using **Playwright**. The tests open a browser, interact with the website, and generate reports showing which checks passed or failed.
 
-- Website tested: https://occupai-backend-final-last.onrender.com/
-- Number of tests: 30 (15 for the Admin account, 15 for the Driver account)
-- Based on our test case sheet (OccupAI TestCases)
+**Website under test:** https://occupai-backend-final-last.onrender.com/
+
+## Getting the project: ZIP download or Git clone
+
+You can get the project in either of these two ways. **Choose one option**—you do not need to do both.
+
+### Option A: Download the ZIP file
+
+1. Open the [OccupAI-Automation GitHub repository](https://github.com/joshaurellano/OccupAI-Automation.git).
+2. Click **Code**, then select **Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open the extracted project folder.
+5. Continue to [Set up the project](#2-set-up-the-project).
+
+### Option B: Clone the repository with Git
+
+Cloning downloads the repository into a folder on your computer. It is useful if you want to pull future updates with Git. See the [official GitHub cloning guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) for more information.
+
+#### 1. Install Git
+
+If Git is not installed, download and install it from [git-scm.com](https://git-scm.com/downloads). You can use **Command Prompt**, **PowerShell**, or **Git Bash**.
+
+Check that Git is installed:
+
+```bat
+git --version
+```
+
+A version number should appear.
+
+#### 2. Clone the repository
+
+1. Open Command Prompt, PowerShell, or Git Bash.
+2. Move to the folder where you want to keep the project. For example, to use your Desktop:
+
+   ```bat
+   cd %USERPROFILE%\\Desktop
+   ```
+
+3. Run:
+
+   ```bat
+   git clone https://github.com/joshaurellano/OccupAI-Automation.git
+   ```
+
+4. Enter the new project folder:
+
+   ```bat
+   cd OccupAI-Automation
+   ```
+
+You now have a local copy of the repository.
+
+#### 3. Set up and run the project
+
+Continue with the **Quick start (Windows)** instructions below:
+
+1. Make sure Node.js is installed.
+2. Double-click `setup.cmd` from inside the `OccupAI-Automation` folder. The script installs dependencies and creates a fresh `.env` file using the credentials configured in the script.
+3. Double-click `run-tests.cmd` to run the tests.
+
+If you prefer to run commands manually, make sure your terminal is in the cloned project folder before running the commands in this README.
+
+**Important:** Cloning or downloading the repository does not create the `.env` file by itself. Run `setup.cmd` to create it. The setup script overwrites an existing `.env` file each time it runs.
 
 ---
 
-## What you need first
+## Quick start (Windows)
 
-1. **Node.js** (version 18 or newer). Download it from https://nodejs.org and install it.
-   To check, open a terminal and type `node -v`.
-2. **The admin and driver logins** (email and password for each). Ask the project owner. They are not stored in this repo.
+You only need to do the setup once, unless you want to reinstall the project dependencies.
 
----
+### 1. Install Node.js
 
-## Option A: Easy way (Windows)
+1. Visit [nodejs.org](https://nodejs.org/).
+2. Download and install the current **LTS** version of Node.js.
+3. Finish the installer, then close and reopen any Command Prompt windows.
 
-1. **Double-click `setup.cmd`.**
-   It installs everything and then asks for the login:
-   - Paste the `.env` download link from the project owner, **or**
-   - Just press Enter and type the logins.
-2. **Double-click `run-tests.cmd`.**
-   The tests run, then a report opens in your browser.
+To check that Node.js is installed, open Command Prompt and run:
 
-That's it.
+```bat
+node -v
+npm -v
+```
 
----
+Both commands should print a version number.
 
-## Option B: Manual way (Windows, Mac, Linux)
+### 2. Set up the project
 
-Open a terminal inside this folder and run:
+1. Extract the project ZIP file to a folder on your computer.
+2. Open the extracted `OccupAI-Automation-main` folder.
+3. Double-click **`setup.cmd`**.
+4. Wait while it installs the project packages and the Chromium browser used by Playwright.
+5. When it says setup is finished, press any key to close the window.
 
-```bash
+The setup script automatically creates a fresh **`.env`** file in the project folder. It fills in the configured admin and driver login credentials for you, so you do not need to download a credentials file or type the logins yourself.
+
+**Important:** Every time you run `setup.cmd`, it replaces the existing `.env` file with the credentials configured in the script. Any custom settings you added to `.env` will be overwritten.
+
+### 3. Run the tests
+
+1. In the same project folder, double-click **`run-tests.cmd`**.
+2. The test runner will start and print the results in the Command Prompt.
+3. When the run finishes, Playwright will try to open the HTML report in your browser.
+4. Press a key when prompted to close the Command Prompt window.
+
+The tests run in a browser without showing the browser window by default. See **Watching the browser during a test** below if you want to watch the interactions.
+
+## What is created?
+
+The `.env` file should be in the project root, in the same folder as `playwright.config.js`. It is created automatically by `setup.cmd`; it contains the login settings required by the tests.
+
+If you cannot see `.env` in File Explorer:
+
+1. Open File Explorer.
+2. Select **View → Show → Hidden items** (the exact wording may vary by Windows version).
+3. Also enable **File name extensions** and check that the file is named `.env`, not `.env.txt`.
+
+Keep `.env private. Do not upload it to GitHub or send it to other people; it contains login credentials.
+
+## Test results and reports
+
+After running the tests, look for these files and folders in the project directory:
+
+| File or folder | What it contains |
+|---|---|
+| `playwright-report/` | HTML report with test details and traces where available. |
+| `results/results.csv` | Test results in a spreadsheet-friendly format, if generated by the reporter. |
+| `results/results.json` | Machine-readable test results. |
+| `results/junit.xml` | JUnit-format test results for compatible tools. |
+| `screenshots/` | Screenshots, if produced by the tests or reporter. |
+
+Some output files or folders may not appear until a test run generates them. CSV files can be opened in Excel or imported into Google Sheets.
+
+### Understanding the status
+
+- **PASS** — the test behaved as expected.
+- **FAIL** — the test did not behave as expected. Review the test output and report for details.
+- **SKIPPED / NOT RUN** — the test was not executed, depending on how the test or reporter labels the result.
+
+## What do the tests check?
+
+The default suite contains **30 core test cases**:
+
+- **Admin tests (TC-A01 to TC-A15):** login behavior, validation messages, password visibility, navigation, dashboard summaries, refresh behavior, and logout.
+- **Driver tests (TC-D01 to TC-D15):** driver login, dashboard information, access restrictions, payment-panel inputs, available-space information, and logout behavior.
+
+The tests interact with the live website. Although they are designed for checking behavior, avoid running them while someone is actively changing the site or its data.
+
+## Helpful options
+
+### Watch the browser during tests
+
+If you want to see the browser interact with the site, open Command Prompt in the project folder and run:
+
+```bat
+npx playwright test --headed
+```
+
+### Run one test by its title
+
+For example, to run tests whose title contains `TC-A01`:
+
+```bat
+npx playwright test -g "TC-A01"
+```
+
+### Open the HTML report again
+
+After a test run, you can open the report again with:
+
+```bat
+npx playwright show-report
+```
+
+### Run commands manually
+
+If you prefer using Command Prompt instead of double-clicking the `.cmd` files, open Command Prompt in the project folder and run:
+
+```bat
 npm install
-npm run setup
-```
-
-This creates a file called `.env`. Open it and fill in the login:
-
-```
-ADMIN_EMAIL=your-admin-email
-ADMIN_PASSWORD=your-admin-password
-DRIVER_EMAIL=your-driver-email
-DRIVER_PASSWORD=your-driver-password
+npx playwright install chromium
 ```
 
 Then run the tests:
 
-```bash
+```bat
 npx playwright test
 ```
 
-Open the report:
+To open the report:
 
-```bash
+```bat
 npx playwright show-report
 ```
 
----
-
-## Where are the results?
-
-| What | Where |
-|------|-------|
-| Screenshots (one per test case, like `TC-A01.png`) | `screenshots/` folder |
-| Test results (PASS / FAIL / NOT RUN, with steps and expected result) | `results/results.csv` |
-| **Bug report** (one row per failed test) | `results/bug-report.csv` |
-| Visual report with traces for failed tests | `playwright-report/` (open with `npx playwright show-report`) |
-| Machine-readable results | `results/junit.xml` and `results/results.json` |
-
-Both CSV files open in Excel or can be pasted into Google Sheets.
-
-### Test results sheet
-Columns: **TC ID, Feature, Test Scenario, Test Steps, Expected Result, Actual Result, Status, Bug ID**, plus screenshot, duration and time of the run.
-
-- **PASS**: the website behaved as expected.
-- **FAIL**: something did not match. The Actual Result column shows why.
-- **NOT RUN**: the test was skipped on purpose (for example a login is missing in `.env`).
-
-### Bug report sheet
-Made automatically after every run. Columns: **Bug ID, Title, TC ID, Feature, Severity, Priority, Status, Steps to Reproduce, Expected Result, Actual Result, Screenshot, Environment, Date Reported, Reported By, Remarks**.
-
-- A real failure gets the next Bug ID (BUG-001, BUG-002, ...) and the status **Open**.
-- A failure caused by a server timeout or by stopping the run gets the status **Needs verification** and no Bug ID. Run the test again before reporting it.
-- Bug IDs are saved in `bugs.json`, so the same bug keeps the same ID on the next run. You can edit the file to use your own IDs.
-- Steps, expected results and severity come from `test-details.json`. Edit that file to change the wording.
-
----
-
-## What is tested
-
-**Admin (TC-A01 to TC-A15):** login page, valid login, loading indicator, password masking and eye toggle,
-blank and wrong credentials, SQL-like text, forgot password, the Parking Overview header and summary cards,
-that the numbers add up, the Updated time refreshing, every left sidebar item, and logout.
-
-**Driver (TC-D01 to TC-D15):** driver login, location and hours, available spaces and summary cards,
-that the numbers are consistent, blocked access to admin pages, the payment panel (price, Duration options,
-Discount, blank and invalid mobile number), the same available spaces as the admin, logout, and the Back button after logout.
-
-Nothing here changes data on the website, so the tests are safe to run any time.
-The older, larger test list is kept in `extra-tests/occupai.full.spec.js` (not run by default).
-
----
-
-## Project files
-
-```
-occupai-tests/
-├── setup.cmd             Windows one-click setup
-├── run-tests.cmd         Windows one-click test run
-├── .env                  Login (private, never upload it)
-├── .env.example          Empty template of .env
-├── bugs.json             Bug IDs for failed tests (kept between runs)
-├── test-details.json     Steps, expected result and severity per test
-├── playwright.config.js  Test settings
-├── reporters/
-│   └── sheet-reporter.js Creates results.csv
-├── scripts/
-│   ├── setup-env.js      Creates .env from the template
-│   └── discover.js       Saves what the pages contain (npm run discover)
-├── extra-tests/
-│   └── occupai.full.spec.js  Extra test cases (not run by default)
-└── tests/
-    └── occupai.spec.js   The 30 core test cases
-```
-
----
+For normal Windows use, **`setup.cmd` followed by `run-tests.cmd` is the recommended workflow**.
 
 ## Troubleshooting
 
-**The first run is very slow or the first tests fail.**
-The website is hosted on a free server that "goes to sleep". Open the website in your browser once, wait for it to load, then run the tests again.
+### `setup.cmd` closes or reports an error
 
-**Every test fails at login.**
-Check `.env`. The email and password must be correct, with no extra spaces.
+- Make sure Node.js is installed by running `node -v` in Command Prompt.
+- Check that your computer is connected to the internet.
+- Run `setup.cmd` again and read the error message shown before the window closes.
+- If needed, open Command Prompt in the project folder and run the commands from the **Run commands manually** section so the error stays visible.
 
-**"npx" or "playwright" is not recognized.**
-Install Node.js, then run `npm install` again.
+### The `.env` file is missing
 
-**A test fails but the website looks fine.**
-The tests find things by their on-screen text. If a button or label was renamed, update the matching text in `tests/occupai.spec.js` (look for the `SEL` section near the top).
+- Make sure `setup.cmd` reached the “Setup finished” message.
+- Confirm you are looking in the same folder as `playwright.config.js`.
+- Show hidden files and file extensions in File Explorer.
+- Check that the folder is writable and not read-only.
 
-**Tests fail only because a word on the page is different.**
-Run `npm run discover` (admin) and `npm run discover -- driver`. The `discovery/` folder shows the real page text and links, so you can fix the text patterns in `tests/occupai.spec.js`.
+### Tests fail during login
 
-**I want to watch the browser while it runs.**
-Run `npx playwright test --headed`.
+- Confirm that the configured admin and driver accounts are still valid.
+- Make sure `setup.cmd` has been run from the project folder.
+- Remember that rerunning `setup.cmd` recreates `.env` using the credentials configured in the script.
+- If credentials have changed, update them in `setup.cmd` before running setup again.
 
-**I want to run just one test.**
-Run `npx playwright test -g "TC-L001"`.
+### The first run is slow or times out
 
----
+The website is hosted on a service that may take time to wake up after inactivity. The first test run can therefore be slower than later runs. Wait for the run to finish and try again if a timeout occurs.
 
-## Important
+### `npx` or Playwright is not recognized
 
-- **Never upload `.env` to GitHub or share it publicly.** It contains the admin password. The `.gitignore` file already blocks it.
-- The tests use a live website. Avoid running them while someone else is changing settings.
+Run these commands from the project folder:
+
+```bat
+npm install
+npx playwright install chromium
+```
+
+Then try `run-tests.cmd` again.
+
+### A test fails but the website appears to work
+
+The tests locate controls using page text and selectors. If the website's labels, buttons, or layout have changed, a test may need to be updated in `tests/occupai.spec.js`.
+
+## Project structure
+
+```text
+OccupAI-Automation-main/
+├── setup.cmd                 Windows setup: installs dependencies and creates .env
+├── run-tests.cmd             Runs the Playwright tests and opens the report
+├── .env                      Generated login configuration (keep private)
+├── package.json              Project scripts and dependencies
+├── playwright.config.js      Playwright configuration
+├── global-setup.js           Waits for the hosted website to respond
+├── reporters/
+│   └── sheet-reporter.js     Writes spreadsheet-style test results
+├── results/                  Test output files
+├── tests/
+│   └── occupai.spec.js       Core automated test cases
+├── scripts/
+│   └── discover.js           Page-discovery helper
+├── bugs.json                  Bug-tracking data
+└── test-details.json         Test descriptions and expected results
+```
+
+## Security reminder
+
+The setup script writes login credentials into `.env`. Treat that file as a password file:
+
+- Do not commit or upload `.env`.
+- Do not include credentials in screenshots, reports, or messages shared publicly.
+- If a password is exposed, change it and update the local setup script as appropriate.

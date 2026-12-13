@@ -25,7 +25,7 @@ echo Creating .env file...
 > ".env" (
     echo ADMIN_EMAIL=jpcambiado@gbox.ncf.edu.ph
     echo ADMIN_PASSWORD="ampoy12345678*"
-    echo DRIVER_EMAIL=janthony.aurellano
+    echo DRIVER_EMAIL=janthony.aurellano@gmail.com
     echo DRIVER_PASSWORD=asterisk01
 )
 
