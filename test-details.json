@@ -1,0 +1,273 @@
+{
+  "TC-A01": {
+    "severity": "Low",
+    "steps": [
+      "Open the OccupAI login page"
+    ],
+    "expected": "The heading 'Welcome back', the Email and Password fields, the Sign in button and the 'Forgot password?' link are shown."
+  },
+  "TC-A02": {
+    "severity": "Critical",
+    "steps": [
+      "Open the OccupAI login page",
+      "Enter the admin email and password",
+      "Click Sign in"
+    ],
+    "expected": "The admin is signed in and the Parking Overview opens."
+  },
+  "TC-A03": {
+    "severity": "Low",
+    "steps": [
+      "Open the OccupAI login page",
+      "Enter the admin email and password",
+      "Click Sign in while the request is slow"
+    ],
+    "expected": "The Sign in button shows a loading indicator (spinner, disabled or changed text) while signing in."
+  },
+  "TC-A04": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Type a password in the Password field"
+    ],
+    "expected": "The typed characters are hidden (shown as dots)."
+  },
+  "TC-A05": {
+    "severity": "Low",
+    "steps": [
+      "Open the OccupAI login page",
+      "Type a password in the Password field",
+      "Look for an eye icon and click it"
+    ],
+    "expected": "An eye icon is shown and clicking it reveals the password as plain text."
+  },
+  "TC-A06": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Leave Email and Password blank",
+      "Click Sign in"
+    ],
+    "expected": "Sign in is rejected and the Login page stays open."
+  },
+  "TC-A07": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Enter the admin email and a wrong password",
+      "Click Sign in"
+    ],
+    "expected": "Sign in is rejected, an error is shown and the Login page stays open."
+  },
+  "TC-A08": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Enter SQL-like text (' OR '1'='1) in the Email and Password fields",
+      "Click Sign in"
+    ],
+    "expected": "The server answers quickly with an 'invalid login' result. The user is not signed in and there is no server error."
+  },
+  "TC-A09": {
+    "severity": "Low",
+    "steps": [
+      "Open the OccupAI login page",
+      "Click 'Forgot password?'"
+    ],
+    "expected": "The password recovery page opens."
+  },
+  "TC-A10": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as admin",
+      "Look at the top of the dashboard"
+    ],
+    "expected": "'Parking Overview' is shown with the Live status and the Updated time."
+  },
+  "TC-A11": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as admin",
+      "Look at the summary cards"
+    ],
+    "expected": "Cards for Available Spaces, Spaces in Use, Total Spaces, Most Vehicles Today, Peak Vehicles Today, Today's Revenue and Current Parking Price are shown."
+  },
+  "TC-A12": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as admin",
+      "Compare Available Spaces, Spaces in Use, Total Spaces and the percentage"
+    ],
+    "expected": "Available + In use = Total, and the percentage in use matches In use / Total."
+  },
+  "TC-A13": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as admin",
+      "Note the Updated time",
+      "Wait a few seconds and check it again"
+    ],
+    "expected": "The Updated time moves forward by itself."
+  },
+  "TC-A14": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as admin",
+      "Click each icon in the left sidebar one by one"
+    ],
+    "expected": "Every sidebar item opens a page with content and no error."
+  },
+  "TC-A15": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as admin",
+      "Click the logout icon at the bottom of the sidebar"
+    ],
+    "expected": "The admin is signed out and the Login page is shown."
+  },
+  "TC-D01": {
+    "severity": "Critical",
+    "steps": [
+      "Open the OccupAI login page",
+      "Enter the driver email and password",
+      "Click Sign in"
+    ],
+    "expected": "The driver is signed in and the parking screen ('Open parking spaces') opens."
+  },
+  "TC-D02": {
+    "severity": "Low",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Look at the bottom of the driver screen"
+    ],
+    "expected": "The location '105 Penafrancia Ave' and the opening hours ('Open daily') are shown."
+  },
+  "TC-D03": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Look at the big headline"
+    ],
+    "expected": "The number of spaces available is shown, with 'N available out of M spaces'."
+  },
+  "TC-D04": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Look at the summary cards"
+    ],
+    "expected": "The Total Spaces, In Use and Spaces Used cards are shown."
+  },
+  "TC-D05": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Compare Available, Total Spaces and Spaces Used"
+    ],
+    "expected": "Total Spaces matches the 'out of' number, and Spaces Used % matches (Total - Available) / Total."
+  },
+  "TC-D06": {
+    "severity": "Critical",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Open admin pages by address (/admin, /dashboard, /revenue, /reports, /settings)"
+    ],
+    "expected": "Admin pages are blocked (error, redirect or empty). The driver cannot see admin content."
+  },
+  "TC-D07": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Look at the payment panel"
+    ],
+    "expected": "The panel shows 'Paying for' Car and the price such as 'PHP 45 / day'."
+  },
+  "TC-D08": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Open the Duration dropdown"
+    ],
+    "expected": "Daily, Weekly and Monthly options are listed."
+  },
+  "TC-D09": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Choose Weekly in the Duration dropdown"
+    ],
+    "expected": "The price changes to a weekly price (PHP ... / week)."
+  },
+  "TC-D10": {
+    "severity": "Low",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Look at the Discount dropdown"
+    ],
+    "expected": "'None' is selected by default."
+  },
+  "TC-D11": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Leave Mobile number blank",
+      "Click 'Pay actual parking with GCash'"
+    ],
+    "expected": "Payment does not start and the driver stays on the page."
+  },
+  "TC-D12": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Type an invalid mobile number (123)",
+      "Click 'Pay actual parking with GCash'"
+    ],
+    "expected": "Payment does not start and the driver stays on the page."
+  },
+  "TC-D13": {
+    "severity": "High",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver and note the available spaces",
+      "Sign out and sign in as admin",
+      "Compare the available spaces"
+    ],
+    "expected": "The driver and admin screens show the same number of available spaces and the same total."
+  },
+  "TC-D14": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Click Sign out"
+    ],
+    "expected": "The driver is signed out and the Login page is shown."
+  },
+  "TC-D15": {
+    "severity": "Medium",
+    "steps": [
+      "Open the OccupAI login page",
+      "Sign in as driver",
+      "Click Sign out",
+      "Click the browser Back button"
+    ],
+    "expected": "The signed-in screen is not shown again."
+  }
+}

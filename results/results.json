@@ -1,0 +1,1346 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\playwright.config.js",
+    "rootDir": "C:/Users/janth/Downloads/playwright-automation-OccupAI/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\global-setup.js",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/janth/Downloads/playwright-automation-OccupAI/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/janth/Downloads/playwright-automation-OccupAI/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests",
+        "snapshotDir": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "https://occupai-backend-final-last.onrender.com",
+          "headless": true,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 45000,
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "results/junit.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/results.json"
+        }
+      ],
+      [
+        "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\reporters\\sheet-reporter.js",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "occupai.spec.js",
+      "file": "occupai.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Admin",
+          "file": "occupai.spec.js",
+          "line": 164,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-A01 Login page displays branding and form fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2471,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:41:59.804Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-2c125cc3b4762ab7fc53",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A02 Valid admin login opens the Parking Overview",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15066,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:42:02.573Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-986b94cdd053539b50a1",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A03 Loading indicator is shown while signing in",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4664,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:42:17.652Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-dcc4f26a6beaa383b07b",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A04 Password field is masked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2562,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:42:22.329Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-9e78daceab62ce25b407",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A05 Password reveal (eye) toggle works",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 18366,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('input[name=\"password\"], #password').first()\nExpected: \u001b[32m\"text\"\u001b[39m\nReceived: \u001b[31m\"password\"\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('input[name=\"password\"], #password').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[name=\"password\"], #password').first()\u001b[22m\n\u001b[2m    33 × locator resolved to <input id=\"password\" type=\"password\" autocomplete=\"current-password\" placeholder=\"Enter your password\"/>\u001b[22m\n\u001b[2m       - unexpected value \"password\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('input[name=\"password\"], #password').first()\nExpected: \u001b[32m\"text\"\u001b[39m\nReceived: \u001b[31m\"password\"\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('input[name=\"password\"], #password').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[name=\"password\"], #password').first()\u001b[22m\n\u001b[2m    33 × locator resolved to <input id=\"password\" type=\"password\" autocomplete=\"current-password\" placeholder=\"Enter your password\"/>\u001b[22m\n\u001b[2m       - unexpected value \"password\"\u001b[22m\n\n    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:207:74\n    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7",
+                        "location": {
+                          "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                          "column": 74,
+                          "line": 207
+                        },
+                        "snippet": " \u001b[90m 205 |\u001b[39m     expect(\u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'BUG: no password reveal (eye) toggle on the login page'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m     \u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 207 |\u001b[39m     \u001b[36mawait\u001b[39m expect(p\u001b[33m.\u001b[39mlocator(\u001b[32m'input[name=\"password\"], #password'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'text'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 208 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 209 |\u001b[39m\n \u001b[90m 210 |\u001b[39m   \u001b[33mT\u001b[39m(\u001b[32m'TC-A06'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Blank Email and Password are rejected'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m (p) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                            "column": 74,
+                            "line": 207
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('input[name=\"password\"], #password').first()\nExpected: \u001b[32m\"text\"\u001b[39m\nReceived: \u001b[31m\"password\"\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('input[name=\"password\"], #password').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[name=\"password\"], #password').first()\u001b[22m\n\u001b[2m    33 × locator resolved to <input id=\"password\" type=\"password\" autocomplete=\"current-password\" placeholder=\"Enter your password\"/>\u001b[22m\n\u001b[2m       - unexpected value \"password\"\u001b[22m\n\n\n \u001b[90m 205 |\u001b[39m     expect(\u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'BUG: no password reveal (eye) toggle on the login page'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m     \u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 207 |\u001b[39m     \u001b[36mawait\u001b[39m expect(p\u001b[33m.\u001b[39mlocator(\u001b[32m'input[name=\"password\"], #password'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'text'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 208 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 209 |\u001b[39m\n \u001b[90m 210 |\u001b[39m   \u001b[33mT\u001b[39m(\u001b[32m'TC-A06'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Blank Email and Password are rejected'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m (p) \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:207:74\u001b[22m\n\u001b[2m    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:42:24.902Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A05-Password-reveal-eye-toggle-works\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A05-Password-reveal-eye-toggle-works\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                        "column": 74,
+                        "line": 207
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 33755,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('input[name=\"password\"], #password').first()\nExpected: \u001b[32m\"text\"\u001b[39m\nReceived: \u001b[31m\"password\"\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('input[name=\"password\"], #password').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[name=\"password\"], #password').first()\u001b[22m\n\u001b[2m    33 × locator resolved to <input id=\"password\" type=\"password\" autocomplete=\"current-password\" placeholder=\"Enter your password\"/>\u001b[22m\n\u001b[2m       - unexpected value \"password\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('input[name=\"password\"], #password').first()\nExpected: \u001b[32m\"text\"\u001b[39m\nReceived: \u001b[31m\"password\"\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('input[name=\"password\"], #password').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[name=\"password\"], #password').first()\u001b[22m\n\u001b[2m    33 × locator resolved to <input id=\"password\" type=\"password\" autocomplete=\"current-password\" placeholder=\"Enter your password\"/>\u001b[22m\n\u001b[2m       - unexpected value \"password\"\u001b[22m\n\n    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:207:74\n    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7",
+                        "location": {
+                          "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                          "column": 74,
+                          "line": 207
+                        },
+                        "snippet": " \u001b[90m 205 |\u001b[39m     expect(\u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'BUG: no password reveal (eye) toggle on the login page'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m     \u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 207 |\u001b[39m     \u001b[36mawait\u001b[39m expect(p\u001b[33m.\u001b[39mlocator(\u001b[32m'input[name=\"password\"], #password'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'text'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 208 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 209 |\u001b[39m\n \u001b[90m 210 |\u001b[39m   \u001b[33mT\u001b[39m(\u001b[32m'TC-A06'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Blank Email and Password are rejected'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m (p) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                            "column": 74,
+                            "line": 207
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('input[name=\"password\"], #password').first()\nExpected: \u001b[32m\"text\"\u001b[39m\nReceived: \u001b[31m\"password\"\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('input[name=\"password\"], #password').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[name=\"password\"], #password').first()\u001b[22m\n\u001b[2m    33 × locator resolved to <input id=\"password\" type=\"password\" autocomplete=\"current-password\" placeholder=\"Enter your password\"/>\u001b[22m\n\u001b[2m       - unexpected value \"password\"\u001b[22m\n\n\n \u001b[90m 205 |\u001b[39m     expect(\u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'BUG: no password reveal (eye) toggle on the login page'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m     \u001b[36mawait\u001b[39m toggle\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 207 |\u001b[39m     \u001b[36mawait\u001b[39m expect(p\u001b[33m.\u001b[39mlocator(\u001b[32m'input[name=\"password\"], #password'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'text'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 208 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 209 |\u001b[39m\n \u001b[90m 210 |\u001b[39m   \u001b[33mT\u001b[39m(\u001b[32m'TC-A06'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Blank Email and Password are rejected'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m (p) \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:207:74\u001b[22m\n\u001b[2m    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-13T11:42:45.558Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A05-Password-reveal-eye-toggle-works-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A05-Password-reveal-eye-toggle-works-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                        "column": 74,
+                        "line": 207
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-fb1d1ef5210f62d600a1",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A06 Blank Email and Password are rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5678,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:43:21.874Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-fb585fcc029f0aff8170",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A07 Wrong password for a valid admin email is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22214,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:43:27.927Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-d99a5fa7c671b088a1e9",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A08 SQL-like text in the login fields is handled safely",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4925,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:43:50.162Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-b1429490f200dad6e8e7",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A09 Forgot Password link opens the recovery page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2335,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:43:55.098Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-6cd507b289cf25802e0c",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A10 Dashboard shows Parking Overview, Live status and Updated time",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 21242,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:43:57.445Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-b20035c1280416874f33",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A11 Dashboard shows all the summary cards",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18600,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:44:18.704Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-4f9f5766a071c7bc27a7",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A12 Available, In use, Total and the percentage add up",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27406,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:44:37.325Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-ec1f2d2b2eb9883b3039",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A13 Updated time refreshes automatically",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 41169,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:45:04.752Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-4d681735879d5ac39a17",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A14 Every left sidebar menu item opens without an error",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 74009,
+                      "error": {
+                        "message": "Error: Sidebar problems:\n503 https://occupai-backend-final-last.onrender.com/api/gcash/issues\n503 https://occupai-backend-final-last.onrender.com/api/stats\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/gcash/issues\",\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/stats\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: Sidebar problems:\n503 https://occupai-backend-final-last.onrender.com/api/gcash/issues\n503 https://occupai-backend-final-last.onrender.com/api/stats\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/gcash/issues\",\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/stats\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at checkSidebarMenu (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:138:97)\n    at T (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:278:5)\n    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7",
+                        "location": {
+                          "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                          "column": 97,
+                          "line": 138
+                        },
+                        "snippet": " \u001b[90m 136 |\u001b[39m   }\n \u001b[90m 137 |\u001b[39m   expect(opened\u001b[33m,\u001b[39m \u001b[32m'Fewer than 3 sidebar items could be opened'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 138 |\u001b[39m   expect([\u001b[33m...\u001b[39mproblems\u001b[33m,\u001b[39m \u001b[33m...\u001b[39merrors]\u001b[33m,\u001b[39m \u001b[32m`Sidebar problems:\\n${[...problems, ...errors].join('\\n')}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 139 |\u001b[39m }\n \u001b[90m 140 |\u001b[39m\n \u001b[90m 141 |\u001b[39m \u001b[90m// Register a test. The screenshot is ALWAYS taken (pass or fail).\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                            "column": 97,
+                            "line": 138
+                          },
+                          "message": "Error: Sidebar problems:\n503 https://occupai-backend-final-last.onrender.com/api/gcash/issues\n503 https://occupai-backend-final-last.onrender.com/api/stats\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/gcash/issues\",\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/stats\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n \u001b[90m 136 |\u001b[39m   }\n \u001b[90m 137 |\u001b[39m   expect(opened\u001b[33m,\u001b[39m \u001b[32m'Fewer than 3 sidebar items could be opened'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 138 |\u001b[39m   expect([\u001b[33m...\u001b[39mproblems\u001b[33m,\u001b[39m \u001b[33m...\u001b[39merrors]\u001b[33m,\u001b[39m \u001b[32m`Sidebar problems:\\n${[...problems, ...errors].join('\\n')}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 139 |\u001b[39m }\n \u001b[90m 140 |\u001b[39m\n \u001b[90m 141 |\u001b[39m \u001b[90m// Register a test. The screenshot is ALWAYS taken (pass or fail).\u001b[39m\n\u001b[2m    at checkSidebarMenu (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:138:97)\u001b[22m\n\u001b[2m    at T (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:278:5)\u001b[22m\n\u001b[2m    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:45:45.938Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A14-Every-44073-item-opens-without-an-error\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A14-Every-44073-item-opens-without-an-error\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                        "column": 97,
+                        "line": 138
+                      }
+                    },
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 45465,
+                      "error": {
+                        "message": "Error: Sidebar problems:\n503 https://occupai-backend-final-last.onrender.com/api/admin/refund-requests\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/admin/refund-requests\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: Sidebar problems:\n503 https://occupai-backend-final-last.onrender.com/api/admin/refund-requests\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/admin/refund-requests\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at checkSidebarMenu (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:138:97)\n    at T (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:278:5)\n    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7",
+                        "location": {
+                          "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                          "column": 97,
+                          "line": 138
+                        },
+                        "snippet": " \u001b[90m 136 |\u001b[39m   }\n \u001b[90m 137 |\u001b[39m   expect(opened\u001b[33m,\u001b[39m \u001b[32m'Fewer than 3 sidebar items could be opened'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 138 |\u001b[39m   expect([\u001b[33m...\u001b[39mproblems\u001b[33m,\u001b[39m \u001b[33m...\u001b[39merrors]\u001b[33m,\u001b[39m \u001b[32m`Sidebar problems:\\n${[...problems, ...errors].join('\\n')}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 139 |\u001b[39m }\n \u001b[90m 140 |\u001b[39m\n \u001b[90m 141 |\u001b[39m \u001b[90m// Register a test. The screenshot is ALWAYS taken (pass or fail).\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                            "column": 97,
+                            "line": 138
+                          },
+                          "message": "Error: Sidebar problems:\n503 https://occupai-backend-final-last.onrender.com/api/admin/refund-requests\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"503 https://occupai-backend-final-last.onrender.com/api/admin/refund-requests\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n \u001b[90m 136 |\u001b[39m   }\n \u001b[90m 137 |\u001b[39m   expect(opened\u001b[33m,\u001b[39m \u001b[32m'Fewer than 3 sidebar items could be opened'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 138 |\u001b[39m   expect([\u001b[33m...\u001b[39mproblems\u001b[33m,\u001b[39m \u001b[33m...\u001b[39merrors]\u001b[33m,\u001b[39m \u001b[32m`Sidebar problems:\\n${[...problems, ...errors].join('\\n')}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 139 |\u001b[39m }\n \u001b[90m 140 |\u001b[39m\n \u001b[90m 141 |\u001b[39m \u001b[90m// Register a test. The screenshot is ALWAYS taken (pass or fail).\u001b[39m\n\u001b[2m    at checkSidebarMenu (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:138:97)\u001b[22m\n\u001b[2m    at T (C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:278:5)\u001b[22m\n\u001b[2m    at C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js:151:7\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-13T11:47:05.474Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A14-Every-44073-item-opens-without-an-error-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\test-results\\occupai-Admin-TC-A14-Every-44073-item-opens-without-an-error-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\janth\\Downloads\\playwright-automation-OccupAI\\tests\\occupai.spec.js",
+                        "column": 97,
+                        "line": 138
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-e4b00f7a4d475a4a1d4e",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-A15 Logout returns to the Login page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 53525,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:47:55.014Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-60c9a88d8140ff5b798b",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Driver",
+          "file": "occupai.spec.js",
+          "line": 290,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-D01 Valid driver login opens the parking screen",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16608,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:48:48.846Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-03c3e117fc3e5bee99fa",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D02 Parking screen shows the location and opening hours",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14135,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:49:05.467Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-e032d96d2cabffe6733e",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D03 Parking screen shows how many spaces are available",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18808,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:49:19.616Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-b18500c9d64d8d7c6b1d",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D04 Total Spaces, In Use and Spaces Used cards are shown",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12537,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:49:38.442Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-091bc2dedaaec335039f",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D05 Available, Total and Spaces Used numbers are consistent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18625,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:49:51.009Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-83126dbd12bac9953abf",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D06 Driver cannot open the admin pages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14994,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:50:09.637Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-1e5d632f27265c26d6d2",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D07 Payment panel shows the vehicle and the daily price",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22888,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:50:24.639Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-3b9aa86e97e2d234901c",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D08 Duration dropdown offers Daily, Weekly and Monthly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17198,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:50:47.533Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-3d44b46352d252e81088",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D09 Choosing the Weekly duration changes the price",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18815,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:51:04.739Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-746d46738befcd3a2654",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D10 Discount dropdown is set to None by default",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23539,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:51:23.560Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-34561ced2c7e96ce83af",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D11 Paying with a blank mobile number does not start the payment",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17486,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:51:47.113Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-6530036e3cb60884eb08",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D12 Paying with an invalid mobile number does not start the payment",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 53852,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:52:04.613Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-e41a2b99f2e988df33bf",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D13 Driver and admin see the same available spaces",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 40955,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:52:58.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-ecbd5bf632748377230d",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D14 Driver logout returns to the Login page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19992,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:53:39.445Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-013a03375a85749018d6",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            },
+            {
+              "title": "TC-D15 Browser Back button after logout does not show the parking screen",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 36099,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T11:53:59.474Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2ef984f48d1c3ccae14f-6b0e757dc451ee13bac9",
+              "file": "occupai.spec.js",
+              "line": 144,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T11:41:43.009Z",
+    "duration": 773082.9720000001,
+    "expected": 28,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}
